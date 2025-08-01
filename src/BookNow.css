@@ -1,0 +1,129 @@
+/* BookNow Page Styles */
+.booknow-page {
+  background: var(--background);
+  color: var(--text);
+  min-height: 100vh;
+  font-family: var(--font-main);
+  text-align: center;
+  padding-bottom: 3rem;
+}
+
+.booknow-title {
+  text-align: center;
+  color: var(--primary-accent);
+  font-size: 2.5rem;
+  font-weight: 900;
+  margin-bottom: 2.2rem;
+  letter-spacing: 2px;
+  border-bottom: 2px solid var(--primary-accent);
+  display: inline-block;
+  padding-bottom: 0.5rem;
+  background: linear-gradient(90deg, var(--primary-accent) 0%, var(--secondary) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.booknow-form-container {
+  max-width: 520px;
+  margin: 2rem auto;
+  background: var(--card-bg);
+  border-radius: 18px;
+  padding: 2.5rem 2rem 2rem 2rem;
+  box-shadow: 0 2px 24px #00ccff30;
+  border: 1.5px solid var(--primary-accent);
+  animation: fadeIn 1.2s cubic-bezier(0.4,0,0.2,1);
+}
+
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.book-input {
+  padding: 1em 1.1em;
+  border-radius: 10px;
+  border: 1.5px solid var(--primary-accent);
+  font-size: 1.1rem;
+  background: #101a23;
+  color: var(--text);
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+  box-shadow: 0 1px 8px #00ccff10;
+}
+.book-input:focus {
+  border: 1.5px solid var(--secondary);
+  box-shadow: 0 2px 16px #00ccff40;
+}
+
+.book-form textarea.book-input {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.portfolio-book-btn {
+  background: var(--primary-accent);
+  color: #181A1B;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  padding: 0.9em 2em;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s, transform 0.2s;
+  display: inline-block;
+  letter-spacing: 1px;
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 16px #00ccff30;
+}
+.portfolio-book-btn:hover, .portfolio-book-btn:focus {
+  background: var(--secondary);
+  color: #fff;
+  transform: scale(1.04);
+}
+
+.booknow-row {
+  display: flex;
+  gap: 1rem;
+}
+.booknow-field {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-width: 0;
+}
+.booknow-field label {
+  font-weight: 600;
+  color: var(--primary-accent);
+  margin-bottom: 0.3em;
+  text-align: left;
+  font-size: 1.05rem;
+  letter-spacing: 0.5px;
+}
+.required {
+  color: #ff4b7d;
+  margin-left: 0.2em;
+}
+.book-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 0.5em;
+  text-align: left;
+}
+@media (max-width: 700px) {
+  .booknow-form-container {
+    padding: 1.2rem 0.5rem 1.2rem 0.5rem;
+  }
+  .booknow-title {
+    font-size: 1.5rem;
+    margin-bottom: 1.2rem;
+  }
+  .booknow-row {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
