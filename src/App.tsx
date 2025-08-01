@@ -134,9 +134,7 @@ function App() {
 				<a className="navbar-link" href="/portfolio">
 					Portfolio
 				</a>
-				<a className="navbar-link" href="services">
-					Services
-				</a>
+				
 				<a className="navbar-link" href="/shop">
 					Shop
 				</a>
